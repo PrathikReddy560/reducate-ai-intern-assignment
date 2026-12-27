@@ -1,0 +1,5 @@
+runtime/
+*.gguf
+*.zip
+__pycache__/
+.venv/
