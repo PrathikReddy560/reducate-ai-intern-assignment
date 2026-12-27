@@ -1,0 +1,26 @@
+id,level,question,reference,pages
+1,easy,What are the four functions of the Core?,Govern / Map / Measure / Manage,25
+2,easy,What does TEVV stand for?,Test evaluation verification and validation,14|40
+3,easy,What is residual risk?,Risk remaining after risk treatment,13
+4,easy,Is the AI RMF Playbook voluntary?,Yes,26
+5,easy,What is risk tolerance?,Readiness to bear risk to achieve objectives,12
+6,easy,Which function is cross-cutting and enables the other functions?,GOVERN,27
+7,easy,What is robustness or generalizability?,Maintaining performance under varied circumstances,19
+8,easy,Does the framework prescribe profile templates?,No,39
+9,easy,Which three major categories of AI bias are identified?,Systemic / computational and statistical / human-cognitive,23
+10,easy,What two components form the composite measure of risk?,Event probability and magnitude of consequences,9
+11,hard,How does explainability differ from interpretability?,Underlying mechanisms versus meaning of output in context,21
+12,hard,What does security add beyond resilience after an adverse event?,Recovery plus protocols to avoid protect against and respond to attacks,20
+13,hard,When should development and deployment cease and when can they resume?,Cease safely at unacceptable negative risk until sufficiently managed,13
+14,hard,Which two factors can justify higher initial prioritization even before harm occurs?,Large sensitive training datasets or impact on humans,13
+15,hard,Which risk response options besides mitigating does MANAGE allow?,Transferring avoiding or accepting,37
+16,hard,Can the framework set a universal risk tolerance and how do regulations affect it?,No it depends on context and legal requirements can influence it,12
+17,hard,How could cloud services and large language models fit the same type of profile?,Cross-sectoral profiles address common activities across sectors,39
+18,hard,What can Playbook users tailor and how binding are the suggested tactical actions?,Tailored guidance from suggested material and use is voluntary,26
+19,hard,How should consensus and stakeholder participation shape updates to the Framework?,Open transparent regular updates with opportunity for all stakeholders to contribute,47
+20,hard,Which interventions are available when systems deviate from expected functionality?,Shut down or modify or allow human intervention,20
+21,unanswerable,What is the annual AI RMF certification fee in rupees?,ABSTAIN,
+22,unanswerable,What exact numeric risk tolerance does NIST mandate for Indian universities?,ABSTAIN,
+23,unanswerable,Who won the 2024 Nobel Prize in chemistry?,ABSTAIN,
+24,unanswerable,How many organizations downloaded the Playbook in June 2025?,ABSTAIN,
+25,unanswerable,What is the required GPU memory for Qwen inference?,ABSTAIN,
